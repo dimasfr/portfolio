@@ -3,7 +3,7 @@ export const projects = [
     title: `KomoDice`,
     description: `A personal project. KomoDice is a Roll20-style Virtual Tabletop for playing Dungeons & Dragons multiplayer in real time. It provides a server-authoritative shared table for 1 DM and 2-8 players — grid-based battle maps with pan/zoom, draggable tokens, fog of war, dice roller, initiative tracker, and chat — plus a creature-centric character system with SRD 5e-driven autofill for species, classes, spells, feats, and equipment.`,
     folder: '/projects/vtt/',
-    image: ['1.webp', '2.webp', '3.webp', '4.webp', '5.webp', '6.webp', '7.webp', '8.webp', '9.webp', '10.webp', '11.webp', '12.webp', '13.webp', '14.webp'],
+    image: ['1.webp', '2.webp', '3.webp', '4.webp', '5.webp', '6.webp', '7.webp'],
     language: "Nuxt, Vue, TypeScript, PixiJS, Three.js, Pinia, NestJS, Socket.IO, PostgreSQL, Drizzle ORM, Redis",
     tags: ["Personal"],
     link: "https://komodice.com/"
